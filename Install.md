@@ -9,6 +9,8 @@
 ```bash
 sudo su
 ```
+> [!WARNING]
+> **接下来的所有步骤都需要在 `root` 用户下执行！**
 
 ### 第1步：Clash 配置
 1. 使用 `clash-verge` 命令打开clash-verge
