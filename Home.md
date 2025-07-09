@@ -11,7 +11,7 @@
 
 它解决了如下问题：
 - 我所在的地区无法直连 GitHub 与 cache
-- 我的 flake 里有私人仓库，需要 SSH & GPG 密钥才能访问
+- 我的 [nix-config](https://github.com/zjm54321/nix-config) 里有私人仓库，需要 SSH & GPG 密钥才能访问
 
 
 # 镜像特点
